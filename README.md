@@ -1,5 +1,11 @@
 # Emberfall Sigils
 
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/coblienk/emberfall-sigils/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/coblienk/emberfall-sigils/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+
+Entered in the make.fun bounty [Make the best roguelike deckbuilder game](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600).
+
 An original roguelike deckbuilder that runs offline in a desktop browser from
 static files — no build step, no network requests, no external assets (all art
 is inline SVG, all sound is WebAudio).
